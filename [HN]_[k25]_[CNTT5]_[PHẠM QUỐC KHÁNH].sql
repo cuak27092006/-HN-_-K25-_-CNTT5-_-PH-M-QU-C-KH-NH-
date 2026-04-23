@@ -34,7 +34,7 @@ ADD email VARCHAR(100) UNIQUE;
 
  ALTER TABLE Project
  ADD CONSTRAINT check_date
- CHECK ( end_date >= start_date);
+CHECK (end_date IS NULL OR end_date >= start_date);
 
 INSERT INTO Department (dept_id, dept_name, location) 
 VALUES
